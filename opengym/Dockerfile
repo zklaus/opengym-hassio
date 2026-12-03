@@ -2,9 +2,9 @@
 # beside it. No upstream file is edited (docs/requirements.md DR-1, decisions/001).
 # Both images must be the same openGym release and are pinned by digest; change tag and
 # digest together.
-FROM ghcr.io/duartesantos8/opengym-api:1.4.5@sha256:397c83e9ac33a413bc8f21e66b2e55038100fc7f9da900d80be28b30fbb12ea8 AS api
+FROM ghcr.io/duartesantos8/opengym-api:1.4.6@sha256:1913df42d97a3187a02281359b4b8b4835c844ea0f6665cb17cca07e74ec7f00 AS api
 
-FROM ghcr.io/duartesantos8/opengym-web:1.4.5@sha256:e621677554302a0e1745e3b8c90acddc7d7149e118c4d683d51c13aa88f47d27
+FROM ghcr.io/duartesantos8/opengym-web:1.4.6@sha256:0090133859add25df7e53d707176071d10654bac4611ab57924430b76f6b0d53
 
 USER root
 
