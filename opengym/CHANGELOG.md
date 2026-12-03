@@ -5,6 +5,7 @@ Changes that are merged but not yet released are collected under "Unreleased".
 
 ## Unreleased
 
+- Carries openGym 1.4.6, unmodified (was 1.4.5). What changed in openGym: https://github.com/DuarteSantos8/openGym/releases/tag/v1.4.6
 - Documentation: what a restore on another device needs besides the add-on's own backup.
 
 ## 1.4.5-2
